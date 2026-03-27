@@ -77,14 +77,15 @@
                 
                 
                 
-    <a id="card_witch" data-rarity-id="2" data-elixir="5" data-common-level="11" data-arena="6" data-upgrade="78" data-trade="3" class="player_card_link player_card_item" href="/card/witch">
+                
+    <a id="card_witch" data-rarity-id="2" data-elixir="5" data-common-level="12" data-arena="6" data-upgrade="0" data-trade="0" class="player_card_link player_card_item" href="/card/witch">
         <div class="player_cards__card_item">
 
 
 
 <img class="deck_card  ui image" style="" loading="lazy" alt="Witch" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards-gold/v9-f09d5c9d/witch.png">
             <div class="ui center aligned player_cards__card_level">
-                Lvl 11
+                Lvl 12
             </div>
             <div class="player_cards__card_name">
                 
@@ -93,17 +94,17 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:78%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:0%;"></div>
 
                 <div class="ui link card_upgrades">
-                    39 / 50
+                    0 / 70
                 </div>
             </div>
             <div class="player_cards__star_level_container">
                         <img class="player_cards__star_level" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
             </div>
             <div class="player_cards__crelixir">5</div>
-            <div class="trade_count">        3x
+            <div class="trade_count">        0x
 </div>
         </div>
     </a><a id="card_freeze" data-rarity-id="2" data-elixir="4" data-common-level="11" data-arena="8" data-upgrade="84" data-trade="4" class="player_card_link player_card_item" href="/card/freeze">
@@ -135,7 +136,7 @@
             <div class="trade_count">        4x
 </div>
         </div>
-    </a><a id="card_hog-rider" data-rarity-id="1" data-elixir="4" data-common-level="11" data-arena="5" data-upgrade="0" data-trade="0" class="player_card_link player_card_item" href="/card/hog-rider">
+    </a><a id="card_hog-rider" data-rarity-id="1" data-elixir="4" data-common-level="11" data-arena="5" data-upgrade="8" data-trade="0" class="player_card_link player_card_item" href="/card/hog-rider">
         <div class="player_cards__card_item">
 
 
@@ -151,10 +152,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:0%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:8%;"></div>
 
                 <div class="ui link card_upgrades">
-                    0 / 400
+                    32 / 400
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -339,7 +340,7 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_prince" data-rarity-id="2" data-elixir="5" data-common-level="10" data-arena="7" data-upgrade="36" data-trade="1" class="player_card_link player_card_item" href="/card/prince">
+    </a><a id="card_prince" data-rarity-id="2" data-elixir="5" data-common-level="10" data-arena="7" data-upgrade="56" data-trade="1" class="player_card_link player_card_item" href="/card/prince">
         <div class="player_cards__card_item">
 
 
@@ -355,10 +356,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:36%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:56%;"></div>
 
                 <div class="ui link card_upgrades">
-                    11 / 30
+                    17 / 30
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -368,7 +369,7 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_hunter" data-rarity-id="2" data-elixir="4" data-common-level="10" data-arena="10" data-upgrade="50" data-trade="1" class="player_card_link player_card_item" href="/card/hunter">
+    </a><a id="card_hunter" data-rarity-id="2" data-elixir="4" data-common-level="10" data-arena="10" data-upgrade="53" data-trade="1" class="player_card_link player_card_item" href="/card/hunter">
         <div class="player_cards__card_item">
 
 
@@ -384,10 +385,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:50%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:53%;"></div>
 
                 <div class="ui link card_upgrades">
-                    15 / 30
+                    16 / 30
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -397,7 +398,7 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_baby-dragon" data-rarity-id="2" data-elixir="4" data-common-level="10" data-arena="6" data-upgrade="23" data-trade="0" class="player_card_link player_card_item" href="/card/baby-dragon">
+    </a><a id="card_baby-dragon" data-rarity-id="2" data-elixir="4" data-common-level="10" data-arena="6" data-upgrade="33" data-trade="1" class="player_card_link player_card_item" href="/card/baby-dragon">
         <div class="player_cards__card_item">
 
 
@@ -413,17 +414,17 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:23%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:33%;"></div>
 
                 <div class="ui link card_upgrades">
-                    7 / 30
+                    10 / 30
                 </div>
             </div>
             <div class="player_cards__star_level_container">
                     <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
             </div>
             <div class="player_cards__crelixir">4</div>
-            <div class="trade_count">        0x
+            <div class="trade_count">        1x
 </div>
         </div>
     </a><a id="card_barbarian-barrel" data-rarity-id="2" data-elixir="2" data-common-level="10" data-arena="9" data-upgrade="23" data-trade="0" class="player_card_link player_card_item" href="/card/barbarian-barrel">
@@ -455,7 +456,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_minion-horde" data-rarity-id="0" data-elixir="5" data-common-level="10" data-arena="10" data-upgrade="29" data-trade="1" class="player_card_link player_card_item" href="/card/minion-horde">
+    </a><a id="card_minion-horde" data-rarity-id="0" data-elixir="5" data-common-level="10" data-arena="10" data-upgrade="34" data-trade="1" class="player_card_link player_card_item" href="/card/minion-horde">
         <div class="player_cards__card_item">
 
 
@@ -471,10 +472,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:29%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:34%;"></div>
 
                 <div class="ui link card_upgrades">
-                    295 / 1,000
+                    342 / 1,000
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -484,7 +485,36 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_cannon" data-rarity-id="0" data-elixir="3" data-common-level="10" data-arena="3" data-upgrade="72" data-trade="2" class="player_card_link player_card_item" href="/card/cannon">
+    </a><a id="card_knight" data-rarity-id="0" data-elixir="3" data-common-level="10" data-arena="0" data-upgrade="12" data-trade="0" class="player_card_link player_card_item" href="/card/knight">
+        <div class="player_cards__card_item">
+
+
+
+<img class="deck_card  ui image" style="" loading="lazy" alt="Knight" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/knight.png">
+            <div class="ui center aligned player_cards__card_level">
+                Lvl 10
+            </div>
+            <div class="player_cards__card_name">
+                
+                Knight
+                
+            </div>
+            <div class="player_cards__card_progress_container ">
+
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:12%;"></div>
+
+                <div class="ui link card_upgrades">
+                    122 / 1,000
+                </div>
+            </div>
+            <div class="player_cards__star_level_container">
+                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
+            </div>
+            <div class="player_cards__crelixir">3</div>
+            <div class="trade_count">        0x
+</div>
+        </div>
+    </a><a id="card_cannon" data-rarity-id="0" data-elixir="3" data-common-level="10" data-arena="3" data-upgrade="81" data-trade="3" class="player_card_link player_card_item" href="/card/cannon">
         <div class="player_cards__card_item">
 
 
@@ -500,17 +530,17 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:72%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:81%;"></div>
 
                 <div class="ui link card_upgrades">
-                    720 / 1,000
+                    812 / 1,000
                 </div>
             </div>
             <div class="player_cards__star_level_container">
                     <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
             </div>
             <div class="player_cards__crelixir">3</div>
-            <div class="trade_count">        2x
+            <div class="trade_count">        3x
 </div>
         </div>
     </a><a id="card_mega-knight" data-rarity-id="3" data-elixir="7" data-common-level="9" data-arena="11" data-upgrade="50" data-trade="0" class="player_card_link player_card_item" href="/card/mega-knight">
@@ -629,6 +659,64 @@
             <div class="trade_count">        0x
 </div>
         </div>
+    </a><a id="card_princess" data-rarity-id="3" data-elixir="3" data-common-level="9" data-arena="11" data-upgrade="50" data-trade="0" class="player_card_link player_card_item" href="/card/princess">
+        <div class="player_cards__card_item">
+
+
+
+<img class="deck_card  ui image" style="" loading="lazy" alt="Princess" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/princess.png">
+            <div class="ui center aligned player_cards__card_level">
+                Lvl 9
+            </div>
+            <div class="player_cards__card_name">
+                
+                Princess
+                
+            </div>
+            <div class="player_cards__card_progress_container ">
+
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:50%;"></div>
+
+                <div class="ui link card_upgrades">
+                    1 / 2
+                </div>
+            </div>
+            <div class="player_cards__star_level_container">
+                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
+            </div>
+            <div class="player_cards__crelixir">3</div>
+            <div class="trade_count">        0x
+</div>
+        </div>
+    </a><a id="card_goblin-giant" data-rarity-id="2" data-elixir="6" data-common-level="9" data-arena="9" data-upgrade="0" data-trade="0" class="player_card_link player_card_item" href="/card/goblin-giant">
+        <div class="player_cards__card_item">
+
+
+
+<img class="deck_card  ui image" style="" loading="lazy" alt="Goblin Giant" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/goblin-giant.png">
+            <div class="ui center aligned player_cards__card_level">
+                Lvl 9
+            </div>
+            <div class="player_cards__card_name">
+                
+                Goblin Giant
+                
+            </div>
+            <div class="player_cards__card_progress_container ">
+
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:0%;"></div>
+
+                <div class="ui link card_upgrades">
+                    0 / 20
+                </div>
+            </div>
+            <div class="player_cards__star_level_container">
+                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
+            </div>
+            <div class="player_cards__crelixir">6</div>
+            <div class="trade_count">        0x
+</div>
+        </div>
     </a><a id="card_x-bow" data-rarity-id="2" data-elixir="6" data-common-level="9" data-arena="10" data-upgrade="45" data-trade="0" class="player_card_link player_card_item" href="/card/x-bow">
         <div class="player_cards__card_item">
 
@@ -716,7 +804,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_skeleton-army" data-rarity-id="2" data-elixir="3" data-common-level="9" data-arena="6" data-upgrade="55" data-trade="1" class="player_card_link player_card_item" href="/card/skeleton-army">
+    </a><a id="card_skeleton-army" data-rarity-id="2" data-elixir="3" data-common-level="9" data-arena="6" data-upgrade="65" data-trade="1" class="player_card_link player_card_item" href="/card/skeleton-army">
         <div class="player_cards__card_item">
 
 
@@ -732,10 +820,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:55%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:65%;"></div>
 
                 <div class="ui link card_upgrades">
-                    11 / 20
+                    13 / 20
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -774,7 +862,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_barbarian-hut" data-rarity-id="1" data-elixir="6" data-common-level="9" data-arena="9" data-upgrade="83" data-trade="3" class="player_card_link player_card_item" href="/card/barbarian-hut">
+    </a><a id="card_barbarian-hut" data-rarity-id="1" data-elixir="6" data-common-level="9" data-arena="9" data-upgrade="91" data-trade="3" class="player_card_link player_card_item" href="/card/barbarian-hut">
         <div class="player_cards__card_item">
 
 
@@ -790,10 +878,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:83%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:91%;"></div>
 
                 <div class="ui link card_upgrades">
-                    166 / 200
+                    182 / 200
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -803,7 +891,7 @@
             <div class="trade_count">        3x
 </div>
         </div>
-    </a><a id="card_inferno-tower" data-rarity-id="1" data-elixir="5" data-common-level="9" data-arena="4" data-upgrade="7" data-trade="0" class="player_card_link player_card_item" href="/card/inferno-tower">
+    </a><a id="card_inferno-tower" data-rarity-id="1" data-elixir="5" data-common-level="9" data-arena="4" data-upgrade="13" data-trade="0" class="player_card_link player_card_item" href="/card/inferno-tower">
         <div class="player_cards__card_item">
 
 
@@ -819,10 +907,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:7%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:13%;"></div>
 
                 <div class="ui link card_upgrades">
-                    15 / 200
+                    27 / 200
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -890,7 +978,7 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_bomb-tower" data-rarity-id="1" data-elixir="4" data-common-level="9" data-arena="4" data-upgrade="26" data-trade="1" class="player_card_link player_card_item" href="/card/bomb-tower">
+    </a><a id="card_bomb-tower" data-rarity-id="1" data-elixir="4" data-common-level="9" data-arena="4" data-upgrade="40" data-trade="1" class="player_card_link player_card_item" href="/card/bomb-tower">
         <div class="player_cards__card_item">
 
 
@@ -906,10 +994,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:26%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:40%;"></div>
 
                 <div class="ui link card_upgrades">
-                    53 / 200
+                    81 / 200
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -919,7 +1007,7 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_mini-pekka-hero" data-rarity-id="1" data-elixir="4" data-common-level="9" data-arena="0" data-upgrade="50" data-trade="2" class="player_card_link player_card_item" href="/card/mini-pekka-hero">
+    </a><a id="card_mini-pekka-hero" data-rarity-id="1" data-elixir="4" data-common-level="9" data-arena="0" data-upgrade="79" data-trade="3" class="player_card_link player_card_item" href="/card/mini-pekka-hero">
         <div class="player_cards__card_item">
 
 
@@ -935,17 +1023,17 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:50%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:79%;"></div>
 
                 <div class="ui link card_upgrades">
-                    100 / 200
+                    159 / 200
                 </div>
             </div>
             <div class="player_cards__star_level_container">
                     <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
             </div>
             <div class="player_cards__crelixir">4</div>
-            <div class="trade_count">        2x
+            <div class="trade_count">        3x
 </div>
         </div>
     </a><a id="card_valkyrie" data-rarity-id="1" data-elixir="4" data-common-level="9" data-arena="2" data-upgrade="3" data-trade="0" class="player_card_link player_card_item" href="/card/valkyrie">
@@ -1006,7 +1094,7 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_mega-minion" data-rarity-id="1" data-elixir="3" data-common-level="9" data-arena="3" data-upgrade="34" data-trade="1" class="player_card_link player_card_item" href="/card/mega-minion">
+    </a><a id="card_mega-minion" data-rarity-id="1" data-elixir="3" data-common-level="9" data-arena="3" data-upgrade="46" data-trade="1" class="player_card_link player_card_item" href="/card/mega-minion">
         <div class="player_cards__card_item">
 
 
@@ -1022,10 +1110,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:34%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:46%;"></div>
 
                 <div class="ui link card_upgrades">
-                    69 / 200
+                    93 / 200
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1064,7 +1152,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_royal-recruits" data-rarity-id="0" data-elixir="7" data-common-level="9" data-arena="7" data-upgrade="12" data-trade="0" class="player_card_link player_card_item" href="/card/royal-recruits">
+    </a><a id="card_royal-recruits" data-rarity-id="0" data-elixir="7" data-common-level="9" data-arena="7" data-upgrade="14" data-trade="0" class="player_card_link player_card_item" href="/card/royal-recruits">
         <div class="player_cards__card_item">
 
 
@@ -1080,10 +1168,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:12%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:14%;"></div>
 
                 <div class="ui link card_upgrades">
-                    96 / 800
+                    112 / 800
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1093,7 +1181,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_barbarians" data-rarity-id="0" data-elixir="5" data-common-level="9" data-arena="3" data-upgrade="38" data-trade="1" class="player_card_link player_card_item" href="/card/barbarians">
+    </a><a id="card_barbarians" data-rarity-id="0" data-elixir="5" data-common-level="9" data-arena="3" data-upgrade="48" data-trade="1" class="player_card_link player_card_item" href="/card/barbarians">
         <div class="player_cards__card_item">
 
 
@@ -1109,10 +1197,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:38%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:48%;"></div>
 
                 <div class="ui link card_upgrades">
-                    304 / 800
+                    384 / 800
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1151,7 +1239,7 @@
             <div class="trade_count">        3x
 </div>
         </div>
-    </a><a id="card_tesla" data-rarity-id="0" data-elixir="4" data-common-level="9" data-arena="10" data-upgrade="0" data-trade="0" class="player_card_link player_card_item" href="/card/tesla">
+    </a><a id="card_tesla" data-rarity-id="0" data-elixir="4" data-common-level="9" data-arena="10" data-upgrade="25" data-trade="0" class="player_card_link player_card_item" href="/card/tesla">
         <div class="player_cards__card_item">
 
 
@@ -1167,10 +1255,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:0%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:25%;"></div>
 
                 <div class="ui link card_upgrades">
-                    0 / 800
+                    200 / 800
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1180,33 +1268,33 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_knight" data-rarity-id="0" data-elixir="3" data-common-level="9" data-arena="0" data-upgrade="79" data-trade="2" class="player_card_link player_card_item" href="/card/knight">
+    </a><a id="card_goblin-gang" data-rarity-id="0" data-elixir="3" data-common-level="9" data-arena="9" data-upgrade="1" data-trade="0" class="player_card_link player_card_item" href="/card/goblin-gang">
         <div class="player_cards__card_item">
 
 
 
-<img class="deck_card  ui image" style="" loading="lazy" alt="Knight" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/knight.png">
+<img class="deck_card  ui image" style="" loading="lazy" alt="Goblin Gang" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/goblin-gang.png">
             <div class="ui center aligned player_cards__card_level">
                 Lvl 9
             </div>
             <div class="player_cards__card_name">
                 
-                Knight
+                Goblin Gang
                 
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:79%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:1%;"></div>
 
                 <div class="ui link card_upgrades">
-                    637 / 800
+                    10 / 800
                 </div>
             </div>
             <div class="player_cards__star_level_container">
                     <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
             </div>
             <div class="player_cards__crelixir">3</div>
-            <div class="trade_count">        2x
+            <div class="trade_count">        0x
 </div>
         </div>
     </a><a id="card_goblins" data-rarity-id="0" data-elixir="2" data-common-level="9" data-arena="1" data-upgrade="86" data-trade="2" class="player_card_link player_card_item" href="/card/goblins">
@@ -1238,7 +1326,7 @@
             <div class="trade_count">        2x
 </div>
         </div>
-    </a><a id="card_zap" data-rarity-id="0" data-elixir="2" data-common-level="9" data-arena="5" data-upgrade="16" data-trade="0" class="player_card_link player_card_item" href="/card/zap">
+    </a><a id="card_zap" data-rarity-id="0" data-elixir="2" data-common-level="9" data-arena="5" data-upgrade="27" data-trade="0" class="player_card_link player_card_item" href="/card/zap">
         <div class="player_cards__card_item">
 
 
@@ -1254,10 +1342,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:16%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:27%;"></div>
 
                 <div class="ui link card_upgrades">
-                    132 / 800
+                    222 / 800
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1296,7 +1384,7 @@
             <div class="trade_count">        2x
 </div>
         </div>
-    </a><a id="card_electro-spirit" data-rarity-id="0" data-elixir="1" data-common-level="9" data-arena="4" data-upgrade="7" data-trade="0" class="player_card_link player_card_item" href="/card/electro-spirit">
+    </a><a id="card_electro-spirit" data-rarity-id="0" data-elixir="1" data-common-level="9" data-arena="4" data-upgrade="50" data-trade="1" class="player_card_link player_card_item" href="/card/electro-spirit">
         <div class="player_cards__card_item">
 
 
@@ -1312,20 +1400,20 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:7%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:50%;"></div>
 
                 <div class="ui link card_upgrades">
-                    61 / 800
+                    401 / 800
                 </div>
             </div>
             <div class="player_cards__star_level_container">
                     <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
             </div>
             <div class="player_cards__crelixir">1</div>
-            <div class="trade_count">        0x
+            <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_ice-spirit" data-rarity-id="0" data-elixir="1" data-common-level="9" data-arena="8" data-upgrade="32" data-trade="1" class="player_card_link player_card_item" href="/card/ice-spirit">
+    </a><a id="card_ice-spirit" data-rarity-id="0" data-elixir="1" data-common-level="9" data-arena="8" data-upgrade="39" data-trade="1" class="player_card_link player_card_item" href="/card/ice-spirit">
         <div class="player_cards__card_item">
 
 
@@ -1341,10 +1429,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:32%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:39%;"></div>
 
                 <div class="ui link card_upgrades">
-                    257 / 800
+                    319 / 800
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1354,7 +1442,7 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_lightning" data-rarity-id="2" data-elixir="6" data-common-level="8" data-arena="8" data-upgrade="50" data-trade="0" class="player_card_link player_card_item" href="/card/lightning">
+    </a><a id="card_lightning" data-rarity-id="2" data-elixir="6" data-common-level="8" data-arena="8" data-upgrade="70" data-trade="0" class="player_card_link player_card_item" href="/card/lightning">
         <div class="player_cards__card_item">
 
 
@@ -1370,10 +1458,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:50%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:70%;"></div>
 
                 <div class="ui link card_upgrades">
-                    5 / 10
+                    7 / 10
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1383,7 +1471,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_giant-skeleton" data-rarity-id="2" data-elixir="6" data-common-level="8" data-arena="8" data-upgrade="40" data-trade="0" class="player_card_link player_card_item" href="/card/giant-skeleton">
+    </a><a id="card_giant-skeleton" data-rarity-id="2" data-elixir="6" data-common-level="8" data-arena="8" data-upgrade="60" data-trade="0" class="player_card_link player_card_item" href="/card/giant-skeleton">
         <div class="player_cards__card_item">
 
 
@@ -1399,39 +1487,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:40%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:60%;"></div>
 
                 <div class="ui link card_upgrades">
-                    4 / 10
-                </div>
-            </div>
-            <div class="player_cards__star_level_container">
-                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
-            </div>
-            <div class="player_cards__crelixir">6</div>
-            <div class="trade_count">        0x
-</div>
-        </div>
-    </a><a id="card_goblin-giant" data-rarity-id="2" data-elixir="6" data-common-level="8" data-arena="9" data-upgrade="90" data-trade="0" class="player_card_link player_card_item" href="/card/goblin-giant">
-        <div class="player_cards__card_item">
-
-
-
-<img class="deck_card  ui image" style="" loading="lazy" alt="Goblin Giant" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/goblin-giant.png">
-            <div class="ui center aligned player_cards__card_level">
-                Lvl 8
-            </div>
-            <div class="player_cards__card_name">
-                
-                Goblin Giant
-                
-            </div>
-            <div class="player_cards__card_progress_container ">
-
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:90%;"></div>
-
-                <div class="ui link card_upgrades">
-                    9 / 10
+                    6 / 10
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1499,7 +1558,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_poison" data-rarity-id="2" data-elixir="4" data-common-level="8" data-arena="9" data-upgrade="80" data-trade="0" class="player_card_link player_card_item" href="/card/poison">
+    </a><a id="card_poison" data-rarity-id="2" data-elixir="4" data-common-level="8" data-arena="9" data-upgrade="90" data-trade="0" class="player_card_link player_card_item" href="/card/poison">
         <div class="player_cards__card_item">
 
 
@@ -1515,10 +1574,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:80%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:90%;"></div>
 
                 <div class="ui link card_upgrades">
-                    8 / 10
+                    9 / 10
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1644,7 +1703,7 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_wizard" data-rarity-id="1" data-elixir="5" data-common-level="8" data-arena="4" data-upgrade="22" data-trade="0" class="player_card_link player_card_item" href="/card/wizard">
+    </a><a id="card_wizard" data-rarity-id="1" data-elixir="5" data-common-level="8" data-arena="4" data-upgrade="56" data-trade="1" class="player_card_link player_card_item" href="/card/wizard">
         <div class="player_cards__card_item">
 
 
@@ -1660,10 +1719,39 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:22%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:56%;"></div>
 
                 <div class="ui link card_upgrades">
-                    22 / 100
+                    57 / 100
+                </div>
+            </div>
+            <div class="player_cards__star_level_container">
+                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
+            </div>
+            <div class="player_cards__crelixir">5</div>
+            <div class="trade_count">        1x
+</div>
+        </div>
+    </a><a id="card_royal-hogs" data-rarity-id="1" data-elixir="5" data-common-level="8" data-arena="7" data-upgrade="25" data-trade="0" class="player_card_link player_card_item" href="/card/royal-hogs">
+        <div class="player_cards__card_item">
+
+
+
+<img class="deck_card  ui image" style="" loading="lazy" alt="Royal Hogs" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/royal-hogs.png">
+            <div class="ui center aligned player_cards__card_level">
+                Lvl 8
+            </div>
+            <div class="player_cards__card_name">
+                
+                Royal Hogs
+                
+            </div>
+            <div class="player_cards__card_progress_container ">
+
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:25%;"></div>
+
+                <div class="ui link card_upgrades">
+                    25 / 100
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1673,7 +1761,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_goblin-hut" data-rarity-id="1" data-elixir="4" data-common-level="8" data-arena="1" data-upgrade="72" data-trade="1" class="player_card_link player_card_item" href="/card/goblin-hut">
+    </a><a id="card_goblin-hut" data-rarity-id="1" data-elixir="4" data-common-level="8" data-arena="1" data-upgrade="96" data-trade="1" class="player_card_link player_card_item" href="/card/goblin-hut">
         <div class="player_cards__card_item">
 
 
@@ -1689,10 +1777,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:72%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:96%;"></div>
 
                 <div class="ui link card_upgrades">
-                    72 / 100
+                    96 / 100
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1702,7 +1790,7 @@
             <div class="trade_count">        1x
 </div>
         </div>
-    </a><a id="card_battle-ram" data-rarity-id="1" data-elixir="4" data-common-level="8" data-arena="3" data-upgrade="56" data-trade="1" class="player_card_link player_card_item" href="/card/battle-ram">
+    </a><a id="card_battle-ram" data-rarity-id="1" data-elixir="4" data-common-level="8" data-arena="3" data-upgrade="90" data-trade="1" class="player_card_link player_card_item" href="/card/battle-ram">
         <div class="player_cards__card_item">
 
 
@@ -1718,10 +1806,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:56%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:90%;"></div>
 
                 <div class="ui link card_upgrades">
-                    56 / 100
+                    90 / 100
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1789,6 +1877,35 @@
             <div class="trade_count">        0x
 </div>
         </div>
+    </a><a id="card_battle-healer" data-rarity-id="1" data-elixir="4" data-common-level="8" data-arena="8" data-upgrade="20" data-trade="0" class="player_card_link player_card_item" href="/card/battle-healer">
+        <div class="player_cards__card_item">
+
+
+
+<img class="deck_card  ui image" style="" loading="lazy" alt="Battle Healer" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/battle-healer.png">
+            <div class="ui center aligned player_cards__card_level">
+                Lvl 8
+            </div>
+            <div class="player_cards__card_name">
+                
+                Battle Healer
+                
+            </div>
+            <div class="player_cards__card_progress_container ">
+
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:20%;"></div>
+
+                <div class="ui link card_upgrades">
+                    20 / 100
+                </div>
+            </div>
+            <div class="player_cards__star_level_container">
+                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
+            </div>
+            <div class="player_cards__crelixir">4</div>
+            <div class="trade_count">        0x
+</div>
+        </div>
     </a><a id="card_furnace" data-rarity-id="1" data-elixir="4" data-common-level="8" data-arena="10" data-upgrade="50" data-trade="1" class="player_card_link player_card_item" href="/card/furnace">
         <div class="player_cards__card_item">
 
@@ -1816,6 +1933,35 @@
             </div>
             <div class="player_cards__crelixir">4</div>
             <div class="trade_count">        1x
+</div>
+        </div>
+    </a><a id="card_royal-giant" data-rarity-id="0" data-elixir="6" data-common-level="8" data-arena="7" data-upgrade="0" data-trade="0" class="player_card_link player_card_item" href="/card/royal-giant">
+        <div class="player_cards__card_item">
+
+
+
+<img class="deck_card  ui image" style="" loading="lazy" alt="Royal Giant" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/royal-giant.png">
+            <div class="ui center aligned player_cards__card_level">
+                Lvl 8
+            </div>
+            <div class="player_cards__card_name">
+                
+                Royal Giant
+                
+            </div>
+            <div class="player_cards__card_progress_container ">
+
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:0%;"></div>
+
+                <div class="ui link card_upgrades">
+                    2 / 400
+                </div>
+            </div>
+            <div class="player_cards__star_level_container">
+                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
+            </div>
+            <div class="player_cards__crelixir">6</div>
+            <div class="trade_count">        0x
 </div>
         </div>
     </a><a id="card_elite-barbarians" data-rarity-id="0" data-elixir="6" data-common-level="8" data-arena="10" data-upgrade="12" data-trade="0" class="player_card_link player_card_item" href="/card/elite-barbarians">
@@ -1847,7 +1993,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_skeleton-dragons" data-rarity-id="0" data-elixir="4" data-common-level="8" data-arena="4" data-upgrade="88" data-trade="1" class="player_card_link player_card_item" href="/card/skeleton-dragons">
+    </a><a id="card_skeleton-dragons" data-rarity-id="0" data-elixir="4" data-common-level="8" data-arena="4" data-upgrade="92" data-trade="1" class="player_card_link player_card_item" href="/card/skeleton-dragons">
         <div class="player_cards__card_item">
 
 
@@ -1863,10 +2009,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:88%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:92%;"></div>
 
                 <div class="ui link card_upgrades">
-                    354 / 400
+                    370 / 400
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -1925,35 +2071,6 @@
 
                 <div class="ui link card_upgrades">
                     250 / 400
-                </div>
-            </div>
-            <div class="player_cards__star_level_container">
-                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
-            </div>
-            <div class="player_cards__crelixir">3</div>
-            <div class="trade_count">        1x
-</div>
-        </div>
-    </a><a id="card_goblin-gang" data-rarity-id="0" data-elixir="3" data-common-level="8" data-arena="9" data-upgrade="72" data-trade="1" class="player_card_link player_card_item" href="/card/goblin-gang">
-        <div class="player_cards__card_item">
-
-
-
-<img class="deck_card  ui image" style="" loading="lazy" alt="Goblin Gang" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/goblin-gang.png">
-            <div class="ui center aligned player_cards__card_level">
-                Lvl 8
-            </div>
-            <div class="player_cards__card_name">
-                
-                Goblin Gang
-                
-            </div>
-            <div class="player_cards__card_progress_container ">
-
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:72%;"></div>
-
-                <div class="ui link card_upgrades">
-                    288 / 400
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -2050,7 +2167,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_skeletons" data-rarity-id="0" data-elixir="1" data-common-level="8" data-arena="2" data-upgrade="86" data-trade="1" class="player_card_link player_card_item" href="/card/skeletons">
+    </a><a id="card_skeletons" data-rarity-id="0" data-elixir="1" data-common-level="8" data-arena="2" data-upgrade="100" data-trade="1" class="player_card_link player_card_item" href="/card/skeletons">
         <div class="player_cards__card_item">
 
 
@@ -2066,10 +2183,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:86%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:100%;"></div>
 
                 <div class="ui link card_upgrades">
-                    346 / 400
+                    424 / 400
                 </div>
             </div>
             <div class="player_cards__star_level_container">
@@ -2108,7 +2225,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_three-musketeers" data-rarity-id="1" data-elixir="9" data-common-level="7" data-arena="7" data-upgrade="8" data-trade="0" class="player_card_link player_card_item" href="/card/three-musketeers">
+    </a><a id="card_three-musketeers" data-rarity-id="1" data-elixir="9" data-common-level="7" data-arena="7" data-upgrade="40" data-trade="0" class="player_card_link player_card_item" href="/card/three-musketeers">
         <div class="player_cards__card_item">
 
 
@@ -2124,74 +2241,16 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:8%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:40%;"></div>
 
                 <div class="ui link card_upgrades">
-                    4 / 50
+                    20 / 50
                 </div>
             </div>
             <div class="player_cards__star_level_container">
                     <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
             </div>
             <div class="player_cards__crelixir">9</div>
-            <div class="trade_count">        0x
-</div>
-        </div>
-    </a><a id="card_royal-hogs" data-rarity-id="1" data-elixir="5" data-common-level="7" data-arena="7" data-upgrade="96" data-trade="0" class="player_card_link player_card_item" href="/card/royal-hogs">
-        <div class="player_cards__card_item">
-
-
-
-<img class="deck_card  ui image" style="" loading="lazy" alt="Royal Hogs" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/royal-hogs.png">
-            <div class="ui center aligned player_cards__card_level">
-                Lvl 7
-            </div>
-            <div class="player_cards__card_name">
-                
-                Royal Hogs
-                
-            </div>
-            <div class="player_cards__card_progress_container ">
-
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:96%;"></div>
-
-                <div class="ui link card_upgrades">
-                    48 / 50
-                </div>
-            </div>
-            <div class="player_cards__star_level_container">
-                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
-            </div>
-            <div class="player_cards__crelixir">5</div>
-            <div class="trade_count">        0x
-</div>
-        </div>
-    </a><a id="card_battle-healer" data-rarity-id="1" data-elixir="4" data-common-level="7" data-arena="8" data-upgrade="28" data-trade="0" class="player_card_link player_card_item" href="/card/battle-healer">
-        <div class="player_cards__card_item">
-
-
-
-<img class="deck_card  ui image" style="" loading="lazy" alt="Battle Healer" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/battle-healer.png">
-            <div class="ui center aligned player_cards__card_level">
-                Lvl 7
-            </div>
-            <div class="player_cards__card_name">
-                
-                Battle Healer
-                
-            </div>
-            <div class="player_cards__card_progress_container ">
-
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:28%;"></div>
-
-                <div class="ui link card_upgrades">
-                    14 / 50
-                </div>
-            </div>
-            <div class="player_cards__star_level_container">
-                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
-            </div>
-            <div class="player_cards__crelixir">4</div>
             <div class="trade_count">        0x
 </div>
         </div>
@@ -2224,7 +2283,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_ice-golem" data-rarity-id="1" data-elixir="2" data-common-level="7" data-arena="8" data-upgrade="90" data-trade="0" class="player_card_link player_card_item" href="/card/ice-golem">
+    </a><a id="card_ice-golem" data-rarity-id="1" data-elixir="2" data-common-level="7" data-arena="8" data-upgrade="96" data-trade="0" class="player_card_link player_card_item" href="/card/ice-golem">
         <div class="player_cards__card_item">
 
 
@@ -2240,45 +2299,16 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:90%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:96%;"></div>
 
                 <div class="ui link card_upgrades">
-                    45 / 50
+                    48 / 50
                 </div>
             </div>
             <div class="player_cards__star_level_container">
                     <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
             </div>
             <div class="player_cards__crelixir">2</div>
-            <div class="trade_count">        0x
-</div>
-        </div>
-    </a><a id="card_royal-giant" data-rarity-id="0" data-elixir="6" data-common-level="7" data-arena="7" data-upgrade="78" data-trade="0" class="player_card_link player_card_item" href="/card/royal-giant">
-        <div class="player_cards__card_item">
-
-
-
-<img class="deck_card  ui image" style="" loading="lazy" alt="Royal Giant" src="https://cdns3.royaleapi.com/cdn-cgi/image/w=150,h=180,format=auto/static/img/cards/v9-f09d5c9d/royal-giant.png">
-            <div class="ui center aligned player_cards__card_level">
-                Lvl 7
-            </div>
-            <div class="player_cards__card_name">
-                
-                Royal Giant
-                
-            </div>
-            <div class="player_cards__card_progress_container ">
-
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:78%;"></div>
-
-                <div class="ui link card_upgrades">
-                    156 / 200
-                </div>
-            </div>
-            <div class="player_cards__star_level_container">
-                    <img class="player_cards__star_level" style="opacity:0;" src="https://cdn.royaleapi.com/static/img/ui/star-level.png?t=d7e2f532c" loading="lazy">
-            </div>
-            <div class="player_cards__crelixir">6</div>
             <div class="trade_count">        0x
 </div>
         </div>
@@ -2311,7 +2341,7 @@
             <div class="trade_count">        0x
 </div>
         </div>
-    </a><a id="card_skeleton-barrel" data-rarity-id="0" data-elixir="3" data-common-level="6" data-arena="9" data-upgrade="4" data-trade="0" class="player_card_link player_card_item" href="/card/skeleton-barrel">
+    </a><a id="card_skeleton-barrel" data-rarity-id="0" data-elixir="3" data-common-level="6" data-arena="9" data-upgrade="94" data-trade="0" class="player_card_link player_card_item" href="/card/skeleton-barrel">
         <div class="player_cards__card_item">
 
 
@@ -2327,10 +2357,10 @@
             </div>
             <div class="player_cards__card_progress_container ">
 
-                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:4%;"></div>
+                <div class="player_cards__card_progress_bg player_cards__progress_color_blue" style="width:94%;"></div>
 
                 <div class="ui link card_upgrades">
-                    4 / 100
+                    94 / 100
                 </div>
             </div>
             <div class="player_cards__star_level_container">

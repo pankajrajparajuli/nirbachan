@@ -1,10 +1,10 @@
 [
   {
     "name": "Witch",
-    "level": 11,
+    "level": 12,
     "elixir": 5,
-    "progress_current": 39,
-    "progress_total": 50
+    "progress_current": 0,
+    "progress_total": 70
   },
   {
     "name": "Freeze",
@@ -17,7 +17,7 @@
     "name": "Hog Rider",
     "level": 11,
     "elixir": 4,
-    "progress_current": 0,
+    "progress_current": 32,
     "progress_total": 400
   },
   {
@@ -59,21 +59,21 @@
     "name": "Prince",
     "level": 10,
     "elixir": 5,
-    "progress_current": 11,
+    "progress_current": 17,
     "progress_total": 30
   },
   {
     "name": "Hunter",
     "level": 10,
     "elixir": 4,
-    "progress_current": 15,
+    "progress_current": 16,
     "progress_total": 30
   },
   {
     "name": "Baby Dragon",
     "level": 10,
     "elixir": 4,
-    "progress_current": 7,
+    "progress_current": 10,
     "progress_total": 30
   },
   {
@@ -112,6 +112,20 @@
     "progress_total": 2
   },
   {
+    "name": "Princess",
+    "level": 9,
+    "elixir": 3,
+    "progress_current": 1,
+    "progress_total": 2
+  },
+  {
+    "name": "Goblin Giant",
+    "level": 9,
+    "elixir": 6,
+    "progress_current": 0,
+    "progress_total": 20
+  },
+  {
     "name": "X-Bow",
     "level": 9,
     "elixir": 6,
@@ -136,7 +150,7 @@
     "name": "Skeleton Army",
     "level": 9,
     "elixir": 3,
-    "progress_current": 11,
+    "progress_current": 13,
     "progress_total": 20
   },
   {
@@ -150,14 +164,14 @@
     "name": "Barbarian Hut",
     "level": 9,
     "elixir": 6,
-    "progress_current": 166,
+    "progress_current": 182,
     "progress_total": 200
   },
   {
     "name": "Inferno Tower",
     "level": 9,
     "elixir": 5,
-    "progress_current": 15,
+    "progress_current": 27,
     "progress_total": 200
   },
   {
@@ -178,14 +192,14 @@
     "name": "Bomb Tower",
     "level": 9,
     "elixir": 4,
-    "progress_current": 53,
+    "progress_current": 81,
     "progress_total": 200
   },
   {
-    "name": "Hero Mini P.E.K.K.A",
+    "name": "Hero\n                Mini P.E.K.K.A",
     "level": 9,
     "elixir": 4,
-    "progress_current": 100,
+    "progress_current": 159,
     "progress_total": 200
   },
   {
@@ -206,7 +220,7 @@
     "name": "Mega Minion",
     "level": 9,
     "elixir": 3,
-    "progress_current": 69,
+    "progress_current": 93,
     "progress_total": 200
   },
   {
@@ -220,14 +234,14 @@
     "name": "Royal Recruits",
     "level": 9,
     "elixir": 7,
-    "progress_current": 96,
+    "progress_current": 112,
     "progress_total": 800
   },
   {
     "name": "Barbarians",
     "level": 9,
     "elixir": 5,
-    "progress_current": 304,
+    "progress_current": 384,
     "progress_total": 800
   },
   {
@@ -241,14 +255,14 @@
     "name": "Tesla",
     "level": 9,
     "elixir": 4,
-    "progress_current": 0,
+    "progress_current": 200,
     "progress_total": 800
   },
   {
-    "name": "Knight",
+    "name": "Goblin Gang",
     "level": 9,
     "elixir": 3,
-    "progress_current": 637,
+    "progress_current": 10,
     "progress_total": 800
   },
   {
@@ -262,7 +276,7 @@
     "name": "Zap",
     "level": 9,
     "elixir": 2,
-    "progress_current": 132,
+    "progress_current": 222,
     "progress_total": 800
   },
   {
@@ -276,35 +290,28 @@
     "name": "Electro Spirit",
     "level": 9,
     "elixir": 1,
-    "progress_current": 61,
+    "progress_current": 401,
     "progress_total": 800
   },
   {
     "name": "Ice Spirit",
     "level": 9,
     "elixir": 1,
-    "progress_current": 257,
+    "progress_current": 319,
     "progress_total": 800
   },
   {
     "name": "Lightning",
     "level": 8,
     "elixir": 6,
-    "progress_current": 5,
+    "progress_current": 7,
     "progress_total": 10
   },
   {
     "name": "Giant Skeleton",
     "level": 8,
     "elixir": 6,
-    "progress_current": 4,
-    "progress_total": 10
-  },
-  {
-    "name": "Goblin Giant",
-    "level": 8,
-    "elixir": 6,
-    "progress_current": 9,
+    "progress_current": 6,
     "progress_total": 10
   },
   {
@@ -325,7 +332,7 @@
     "name": "Poison",
     "level": 8,
     "elixir": 4,
-    "progress_current": 8,
+    "progress_current": 9,
     "progress_total": 10
   },
   {
@@ -350,7 +357,7 @@
     "progress_total": 100
   },
   {
-    "name": "Hero Giant",
+    "name": "Hero\n                Giant",
     "level": 8,
     "elixir": 5,
     "progress_current": 77,
@@ -360,21 +367,28 @@
     "name": "Wizard",
     "level": 8,
     "elixir": 5,
-    "progress_current": 22,
+    "progress_current": 57,
+    "progress_total": 100
+  },
+  {
+    "name": "Royal Hogs",
+    "level": 8,
+    "elixir": 5,
+    "progress_current": 25,
     "progress_total": 100
   },
   {
     "name": "Goblin Hut",
     "level": 8,
     "elixir": 4,
-    "progress_current": 72,
+    "progress_current": 96,
     "progress_total": 100
   },
   {
     "name": "Battle Ram",
     "level": 8,
     "elixir": 4,
-    "progress_current": 56,
+    "progress_current": 90,
     "progress_total": 100
   },
   {
@@ -392,11 +406,25 @@
     "progress_total": 100
   },
   {
+    "name": "Battle Healer",
+    "level": 8,
+    "elixir": 4,
+    "progress_current": 20,
+    "progress_total": 100
+  },
+  {
     "name": "Furnace",
     "level": 8,
     "elixir": 4,
     "progress_current": 50,
     "progress_total": 100
+  },
+  {
+    "name": "Royal Giant",
+    "level": 8,
+    "elixir": 6,
+    "progress_current": 2,
+    "progress_total": 400
   },
   {
     "name": "Elite Barbarians",
@@ -409,7 +437,7 @@
     "name": "Skeleton Dragons",
     "level": 8,
     "elixir": 4,
-    "progress_current": 354,
+    "progress_current": 370,
     "progress_total": 400
   },
   {
@@ -424,13 +452,6 @@
     "level": 8,
     "elixir": 3,
     "progress_current": 250,
-    "progress_total": 400
-  },
-  {
-    "name": "Goblin Gang",
-    "level": 8,
-    "elixir": 3,
-    "progress_current": 288,
     "progress_total": 400
   },
   {
@@ -458,7 +479,7 @@
     "name": "Skeletons",
     "level": 8,
     "elixir": 1,
-    "progress_current": 346,
+    "progress_current": 424,
     "progress_total": 400
   },
   {
@@ -472,21 +493,7 @@
     "name": "Three Musketeers",
     "level": 7,
     "elixir": 9,
-    "progress_current": 4,
-    "progress_total": 50
-  },
-  {
-    "name": "Royal Hogs",
-    "level": 7,
-    "elixir": 5,
-    "progress_current": 48,
-    "progress_total": 50
-  },
-  {
-    "name": "Battle Healer",
-    "level": 7,
-    "elixir": 4,
-    "progress_current": 14,
+    "progress_current": 20,
     "progress_total": 50
   },
   {
@@ -500,15 +507,8 @@
     "name": "Ice Golem",
     "level": 7,
     "elixir": 2,
-    "progress_current": 45,
+    "progress_current": 48,
     "progress_total": 50
-  },
-  {
-    "name": "Royal Giant",
-    "level": 7,
-    "elixir": 6,
-    "progress_current": 156,
-    "progress_total": 200
   },
   {
     "name": "Berserker",
@@ -521,7 +521,7 @@
     "name": "Skeleton Barrel",
     "level": 6,
     "elixir": 3,
-    "progress_current": 4,
+    "progress_current": 94,
     "progress_total": 100
   }
 ]
